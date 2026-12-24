@@ -1,5 +1,6 @@
 const int LED_PIN_RED = 12;
 const int LED_PIN_YELLOW = 13;
+const int LED_PIN_BLUE = 8;
 
 void setup() {
   pinMode(LED_PIN_RED, OUTPUT);
